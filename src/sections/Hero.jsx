@@ -56,7 +56,7 @@ function Hero() {
                 intelligent applications using Machine Learning,
                 Generative AI, and modern web technologies.
                 Transforming ideas into scalable digital products
-                that create real-world impact.
+                that create real-world impact.v
               </p>
             </div>
 
